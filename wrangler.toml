@@ -1,0 +1,7 @@
+name = "terminal3-privvault-agent"
+main = "src/worker.ts"
+compatibility_date = "2026-11-01"
+
+routes = [
+  { pattern = "privvault.doaipm.com", custom_domain = true }
+]
